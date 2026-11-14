@@ -947,9 +947,20 @@ div.banner {
 }
 
 .silent-key-entry-content img {
-  width: 100%;
-  max-width: 240px;
+  width: 50%;
+  max-width: 120px;
   margin: 0 auto;
+}
+
+.silent-key-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.silent-key-gallery img {
+  margin: 0;
 }
 
 .holiday-dinner-card img {
