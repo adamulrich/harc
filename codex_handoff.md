@@ -49,7 +49,10 @@ Most pages use jQuery to load the shared header and footer:
 ## Recent additions and maintenance notes
 
 - `license.html` — license preparation resources, linked as **Get Licensed** in the main navigation.
-- `silent-keys.html` — placeholder memorial page with native expandable `<details>` sections. Duplicate the details block when operator records are available.
+- `silent-keys.html` — memorial page with native expandable `<details>` sections. Duplicate the details block when operator records are available. Keep entries in chronological order by death date, oldest first; place entries without a recorded death date at the end. Use consistent date language and formatting:
+  - Summary: `Full Name — Callsign — Month D, YYYY`; use `Date of death not recorded` when the death date is unavailable.
+  - Known birth and death dates: `<p><strong>Dates:</strong> Month D, YYYY – Month D, YYYY.</p>`.
+  - Known death date only: `<p><strong>Date of death:</strong> Month D, YYYY.</p>`.
 - `holiday-dinner.html` — temporary holiday dinner page using `images/activities/holiday/holiday-dinner-menu-2026.png`.
 - `community-presentations.html` — includes the October 2026 Satellite Radio presentation by Gabe Emerson.
 - `tools.html` — includes the Baofeng Web-Based Programmer link.
